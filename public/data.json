@@ -1,5 +1,82 @@
 [
   {
+    "id": "00610",
+    "name": "A Wander In Liminality (Tape Reissue)",
+    "band": "Vong",
+    "albType": "Album",
+    "genres": [
+      "Black Metal"
+    ],
+    "format": "Cassette",
+    "date": "09/10/2026",
+    "year": 2026
+  },
+  {
+    "id": "00609",
+    "name": "Machination Of Euphoria (Split)",
+    "band": "Putrid Vomit Christ/Runtuh",
+    "albType": "Album",
+    "genres": [
+      "Death Metal",
+      "Doom Metal"
+    ],
+    "format": "CD",
+    "date": "13/11/2026",
+    "year": 2026
+  },
+  {
+    "id": "00608",
+    "name": "TIX3",
+    "band": "Bức Tường",
+    "albType": "Album",
+    "genres": [
+      "Hard Rock",
+      "Alternative Rock"
+    ],
+    "format": "CD",
+    "date": "11/11/2026",
+    "year": 2026
+  },
+  {
+    "id": "00607",
+    "name": "Đường Về (2026 Remastered)",
+    "band": "Quái Vật Tí Hon",
+    "albType": "Album",
+    "genres": [
+      "Post-Rock",
+      "Alternative Rock"
+    ],
+    "format": "Digital/Vinyl/CD",
+    "date": "11/2026",
+    "year": 2026
+  },
+  {
+    "id": "00606",
+    "name": "The Night Never Ended",
+    "band": "Ciggarats",
+    "albType": "EP",
+    "genres": [
+      "Alternative Rock",
+      "Pop Punk"
+    ],
+    "format": "Digital",
+    "date": "20/05/2026",
+    "year": 2026
+  },
+  {
+    "id": "00605",
+    "name": "Bức Tường Unplugged: Cơn mưa tháng năm",
+    "band": "Bức Tường",
+    "albType": "Live Album",
+    "genres": [
+      "Rock",
+      "Unplugged"
+    ],
+    "format": "Digital",
+    "date": "12/10/2026",
+    "year": 2026
+  },
+  {
     "id": "00604",
     "name": "The Other Side Of Regret",
     "band": "Now Or Later",
