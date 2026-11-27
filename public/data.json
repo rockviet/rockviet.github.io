@@ -1,5 +1,43 @@
 [
   {
+    "id": "00613",
+    "name": "Rhythm Zero",
+    "band": "Butchery",
+    "albType": "Album",
+    "genres": [
+      "Death Metal"
+    ],
+    "format": "Digital",
+    "date": "26/11/2025",
+    "year": 2025
+  },
+  {
+    "id": "00612",
+    "name": "O.C.D",
+    "band": "Velodensity",
+    "albType": "Album",
+    "genres": [
+      "Death Metal"
+    ],
+    "format": "Digital",
+    "date": "26/11/2026",
+    "year": 2026
+  },
+  {
+    "id": "00611",
+    "name": "Final Chapter: The Dying Aggressor",
+    "band": "District 105",
+    "albType": "Album",
+    "genres": [
+      "Compilation",
+      "Hardcore",
+      "Metalcore"
+    ],
+    "format": "Digital",
+    "date": "13/11/2026",
+    "year": 2026
+  },
+  {
     "id": "00610",
     "name": "A Wander In Liminality (Tape Reissue)",
     "band": "Vong",
